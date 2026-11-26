@@ -155,6 +155,11 @@
 			},
 		},
 	},
+	"agent_servers": {
+		"claude-acp": {
+			"type": "registry",
+		},
+	},
 	"context_servers": {
 		"Atlassian": {
 			"url": "https://mcp.atlassian.com/v2/mcp",
