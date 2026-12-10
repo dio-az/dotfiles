@@ -134,11 +134,15 @@
 						{ "pattern": "^(sed|awk|cut|sort|uniq|tr|jq)\\b" },
 						{ "pattern": "^(echo|printf|read|strings|which|command|sleep|true)\\b" },
 						{
-							"pattern": "^git( -C [^\\s]+)?( --no-(pager|optional-locks))* (status|log|reflog|diff|show|rev-parse|ls-tree|branch|blame|grep|clang-format|worktree|range-diff|ls-files|merge-base|symbolic-ref)\\b",
+							"pattern": "^git( -C [^\\s]+)?( --no-(pager|optional-locks))* (status|log|shortlog|reflog|diff|show|rev-parse|ls-tree|blame|grep|clang-format|worktree|range-diff|ls-files|merge-base|symbolic-ref)\\b",
+						},
+						{
+							"pattern": "^git( -C [^\\s]+)?( --no-(pager|optional-locks))* branch( (--show-current|--list|-a|-r|-v|-vv))*$",
 						},
 						{
 							"pattern": "^git( -C [^\\s]+)?( --no-pager)? tag( (-l|--list|--sort=[^\\s]+))?$",
 						},
+						{ "pattern": "^git( -C [^\\s]+)?( --no-pager)? remote -v$" },
 						{ "pattern": "^gh (run|pr) (list|view)\\b" },
 						{ "pattern": "^(gofmt|go (test|build|vet|doc|list|version))\\b" },
 						{ "pattern": "^(tofu|terraform) (fmt|validate|show|init)\\b" },
